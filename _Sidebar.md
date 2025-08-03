@@ -3,7 +3,9 @@
 
 <details>
 <summary>👨‍💻 개발자 워크플로우</summary>
+
 - [📂 브랜치 생성 가이드](브랜치-생성)
+
 </details>
 
 <details>
